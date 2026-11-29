@@ -17,10 +17,11 @@ def b64(path):
 # Todas las imágenes embebidas: marcador -> archivo.
 # Un solo diccionario y un solo bucle de sustitución en fill().
 IMAGE_FILES = {
-    "__HERO_PHOTO__": "assets/avatars/tiny-tiger.webp",
+    "__HERO_PHOTO__": "assets/avatars/luffy.webp",
     "__PORTFOLIO_HERO__": "assets/portfolio-hero.png",
     "__AV_TINY__": "assets/avatars-256/tiny.webp",
     "__AV_TINY_TIGER__": "assets/avatars-256/tiny-tiger.webp",
+    "__AV_LUFFY__": "assets/avatars-256/luffy.webp",
     "__AV_EMMANUEL__": "assets/avatars-256/emmanuel.webp",
     "__AV_FANTASMA__": "assets/avatars-256/fantasma.webp",
     "__AV_GASTLY__": "assets/avatars-256/gastly.webp",
@@ -119,9 +120,12 @@ def fill(template):
 
 # (nombre, marcador de imagen, descripción, es el avatar puesto)
 AVATARS = [
+    ("Luffy", "__AV_LUFFY__",
+     "Es Luffy, el capitán de los Piratas de Sombrero de Paja en su forma Gear 5, con su pelo blanco alborotado y su gran sonrisa, siempre listo para la pelea.",
+     True),
     ("Tiny Tiger", "__AV_TINY_TIGER__",
      "Es Tiny Tiger, el tigre de Crash Bandicoot, extremadamente musculoso, que solo viste un taparrabos verde, unas zapatillas rojas y unas hombreras con pinchos, siempre listo para la pelea.",
-     True),
+     False),
     ("Número 1", "__AV_NUMERO_1__",
      "Es Número 1, el líder de los Chicos del Barrio, con sus lentes negros, su playera roja y sus botas enormes, siempre listo para la misión.",
      False),
@@ -305,10 +309,11 @@ index_html = """<!DOCTYPE html>
   </nav>
   <div class="hero-inner">
     <div class="profile-wrap">
-      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/tiny-tiger.mp4" autoplay loop muted playsinline preload="auto"></video>
-      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Tiny Tiger, el tigre musculoso de Crash Bandicoot" hidden>
+      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/luffy.mp4" autoplay loop muted playsinline preload="auto"></video>
+      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Luffy, el capitán de los Piratas de Sombrero de Paja en su forma Gear 5" hidden>
       <button class="profile-arrow" id="profile-arrow" type="button" aria-label="Cambiar foto de perfil" aria-expanded="false">▼</button>
       <div class="profile-menu" id="profile-menu" hidden>
+        <button type="button" data-avatar="luffy">Luffy</button>
         <button type="button" data-avatar="tiny_tiger">Tiny Tiger</button>
         <button type="button" data-avatar="numero_1">Número 1</button>
         <button type="button" data-avatar="iphone">iPhone</button>
@@ -419,6 +424,7 @@ index_html = """<!DOCTYPE html>
     document.body.classList.add('embedded');
   }
   var AVATARS = {
+    luffy: "__AV_LUFFY__",
     tiny_tiger: "__AV_TINY_TIGER__",
     numero_1: "__AV_NUMERO_1__",
     iphone: "__AV_IPHONE__",
@@ -439,6 +445,7 @@ index_html = """<!DOCTYPE html>
     tiburon: "__AV_TIBURON__"
   };
   var AVATAR_VIDEOS = {
+    luffy: "assets/videos/luffy.mp4",
     tiny_tiger: "assets/videos/tiny-tiger.mp4",
     numero_1: "assets/videos/numero-1.mp4",
     iphone: "assets/videos/iphone.mp4",
