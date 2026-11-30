@@ -126,7 +126,7 @@ def fill(template):
 
 # (nombre, marcador de imagen, descripción, es el avatar puesto)
 AVATARS = [
-    ("Luffy", "__AV_LUFFY__",
+    ("Monkey D Luffy", "__AV_LUFFY__",
      "El capitán de los sombreros de paja, en su quinta marcha, que es su fruta despertada; la fruta del DIOS del Sol, Nika. La cual le brinda una apariencia blanca, es elástico y puede transferir su elasticidad a otros objetos.",
      True),
     ("Tiny Tiger", "__AV_TINY_TIGER__",
@@ -322,10 +322,10 @@ index_html = """<!DOCTYPE html>
   <div class="hero-inner">
     <div class="profile-wrap">
       <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/luffy.mp4" autoplay loop muted playsinline preload="auto"></video>
-      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Luffy, el capitán de los Piratas de Sombrero de Paja en su forma Gear 5" hidden>
+      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Monkey D Luffy, el capitán de los Piratas de Sombrero de Paja en su forma Gear 5" hidden>
       <button class="profile-arrow" id="profile-arrow" type="button" aria-label="Cambiar foto de perfil" aria-expanded="false">▼</button>
       <div class="profile-menu" id="profile-menu" hidden>
-        <button type="button" data-avatar="luffy">Luffy</button>
+        <button type="button" data-avatar="luffy">Monkey D Luffy</button>
         <button type="button" data-avatar="tiny_tiger">Tiny Tiger</button>
         <button type="button" data-avatar="numero_1">Número 1</button>
         <button type="button" data-avatar="iphone">iPhone</button>
