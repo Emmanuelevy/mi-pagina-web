@@ -133,7 +133,7 @@ AVATARS = [
      "El tigre de Crash, extremadamente musculoso, rudo, sin miedo, fuerte, siempre dispuesto a pelear si es necesario. Con su ropa única y su emblemática sonrisa. El mejor personaje de Crash.",
      False),
     ("Número 1", "__AV_NUMERO_1__",
-     "Es Número 1, el líder de los Chicos del Barrio, con sus lentes negros, su playera roja y sus botas enormes, siempre listo para la misión.",
+     "Miguel, el líder de los Chicos del Barrio, con su porte y liderazgo nato siempre al frente listo para combatir la tiranía de los adultos. Viste lentes negros, su playera roja y sus botas con propulsores siempre acompañándolo en todas las misiones. Es genial.",
      False),
     ("iPhone", "__AV_IPHONE__",
      "Es un iPhone 17 Pro rojo con patitas y manitas, siempre listo con su carita bonita.",
