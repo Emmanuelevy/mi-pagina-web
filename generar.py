@@ -377,7 +377,7 @@ index_html = """<!DOCTYPE html>
       <p class="section-subtitle">Videojuegos</p>
       <div class="grid">
         <a class="card avatar-toggle" href="videojuegos.html">
-          <img src="__GAME_GTA_V__" alt="Videojuegos">
+          <img src="__GAME_GTA_VI__" alt="Videojuegos">
         </a>
       </div>
       <p class="section-subtitle">Animes</p>
