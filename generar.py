@@ -127,7 +127,7 @@ def fill(template):
 # (nombre, marcador de imagen, descripción, es el avatar puesto)
 AVATARS = [
     ("Luffy", "__AV_LUFFY__",
-     "El capitán de los sombreros de paja, en su quinta marcha, que es su fruta despertada; la fruta del DIOS del Sol Nika. La cual le brinda una apariencia blanca, es elástico y puede transferir si elasticidad a otros objetos.",
+     "El capitán de los sombreros de paja, en su quinta marcha, que es su fruta despertada; la fruta del DIOS del Sol, Nika. La cual le brinda una apariencia blanca, es elástico y puede transferir su elasticidad a otros objetos.",
      True),
     ("Tiny Tiger", "__AV_TINY_TIGER__",
      "Es Tiny Tiger, el tigre de Crash Bandicoot, extremadamente musculoso, que solo viste un taparrabos verde, unas zapatillas rojas y unas hombreras con pinchos, siempre listo para la pelea.",
