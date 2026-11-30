@@ -139,7 +139,7 @@ AVATARS = [
      "Este iPhone rojo con su sofisticada tecnología, limpia, fluida, con sus piecitos, manitas y su carita bonita, siempre está listo para ayudarte con mucho amor.",
      False),
     ("Mushu", "__AV_MUSHU__",
-     "Es Mushu, el dragoncito rojo de Mulán, siempre listo para ayudar con su ingenio, su valentía y su gran corazón.",
+     "El dragon rojo, guardián de Fa Mulán. Aparentemente un ShengLong; puede lanzar fuego y siempre se encuentra listo para ayudar y ganar con su fuerza, ingenio, valentía y su gran corazón.",
      False),
     ("Basilisco", "__AV_BASILISCO__",
      "Es el basilisco macho de Herpo el Loco, el primer basilisco del que hay constancia en los libros de Harry Potter. Nace de un huevo de gallina incubado por un sapo, y el macho luce una pluma escarlata sobre la cabeza. Su mirada mata a quien la ve directo a sus ojos amarillos.",
