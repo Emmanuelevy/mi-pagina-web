@@ -61,6 +61,7 @@ IMAGE_FILES = {
     "__GAME_CRASH_BANDICOOT_2__": "assets/games/crash-bandicoot-2.jpg",
     "__GAME_CRASH_BANDICOOT_3__": "assets/games/crash-bandicoot-3.jpg",
     "__GAME_CRASH_BASH__": "assets/games/crash-bash.jpg",
+    "__GAME_PAC_MAN_WORLD__": "assets/games/pac-man-world.jpg",
     "__ANIME_DRAGON_BALL__": "assets/animes/dragon-ball.jpg",
     "__ANIME_ONE_PIECE__": "assets/animes/one-piece.jpg",
     "__ANIME_NARUTO__": "assets/animes/naruto.jpg",
@@ -209,6 +210,7 @@ GAMES = [
     ("Crash Bandicoot 2", "https://es.wikipedia.org/wiki/Crash_Bandicoot_2:_Cortex_Strikes_Back", "__GAME_CRASH_BANDICOOT_2__"),
     ("Crash Bandicoot 3", "https://es.wikipedia.org/wiki/Crash_Bandicoot_3:_Warped", "__GAME_CRASH_BANDICOOT_3__"),
     ("Crash Bash", "https://es.wikipedia.org/wiki/Crash_Bash", "__GAME_CRASH_BASH__"),
+    ("Pac-Man World", "https://es.wikipedia.org/wiki/Pac-Man_World", "__GAME_PAC_MAN_WORLD__"),
 ]
 
 ANIMES = [
