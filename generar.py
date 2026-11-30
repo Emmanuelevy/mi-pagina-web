@@ -136,7 +136,7 @@ AVATARS = [
      "Miguel, el líder de los Chicos del Barrio, con su porte y liderazgo nato siempre al frente listo para combatir la tiranía de los adultos. Viste lentes negros, su playera roja y sus botas con propulsores siempre acompañándolo en todas las misiones. Es genial.",
      False),
     ("iPhone", "__AV_IPHONE__",
-     "Es un iPhone 17 Pro rojo con patitas y manitas, siempre listo con su carita bonita.",
+     "Este iPhone rojo con su sofisticada tecnología, limpia, fluida, con sus piecitos, manitas y su carita bonita, siempre está listo para ayudarte con mucho amor.",
      False),
     ("Mushu", "__AV_MUSHU__",
      "Es Mushu, el dragoncito rojo de Mulán, siempre listo para ayudar con su ingenio, su valentía y su gran corazón.",
