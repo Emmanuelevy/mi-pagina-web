@@ -130,7 +130,7 @@ AVATARS = [
      "El capitán de los sombreros de paja, en su quinta marcha, que es su fruta despertada; la fruta del DIOS del Sol, Nika. La cual le brinda una apariencia blanca, es elástico y puede transferir su elasticidad a otros objetos.",
      True),
     ("Tiny Tiger", "__AV_TINY_TIGER__",
-     "Es Tiny Tiger, el tigre de Crash Bandicoot, extremadamente musculoso, que solo viste un taparrabos verde, unas zapatillas rojas y unas hombreras con pinchos, siempre listo para la pelea.",
+     "El tigre de Crash, extremadamente musculoso, rudo, sin miedo, fuerte, siempre dispuesto a pelear si es necesario. Con su ropa única y su emblemática sonrisa. El mejor personaje de Crash.",
      False),
     ("Número 1", "__AV_NUMERO_1__",
      "Es Número 1, el líder de los Chicos del Barrio, con sus lentes negros, su playera roja y sus botas enormes, siempre listo para la misión.",
