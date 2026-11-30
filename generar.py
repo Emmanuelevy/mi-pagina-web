@@ -56,6 +56,11 @@ IMAGE_FILES = {
     "__GAME_METAL_SLUG_3__": "assets/games/metal-slug-3.jpg",
     "__GAME_METAL_SLUG_4__": "assets/games/metal-slug-4.jpg",
     "__GAME_METAL_SLUG_5__": "assets/games/metal-slug-5.jpg",
+    "__GAME_CRASH_CTR__": "assets/games/crash-ctr.jpg",
+    "__GAME_CRASH_BANDICOOT__": "assets/games/crash-bandicoot.jpg",
+    "__GAME_CRASH_BANDICOOT_2__": "assets/games/crash-bandicoot-2.jpg",
+    "__GAME_CRASH_BANDICOOT_3__": "assets/games/crash-bandicoot-3.jpg",
+    "__GAME_CRASH_BASH__": "assets/games/crash-bash.jpg",
     "__ANIME_DRAGON_BALL__": "assets/animes/dragon-ball.jpg",
     "__ANIME_ONE_PIECE__": "assets/animes/one-piece.jpg",
     "__ANIME_NARUTO__": "assets/animes/naruto.jpg",
@@ -199,6 +204,11 @@ GAMES = [
     ("Metal Slug 3", "https://en.wikipedia.org/wiki/Metal_Slug_3", "__GAME_METAL_SLUG_3__"),
     ("Metal Slug 4", "https://en.wikipedia.org/wiki/Metal_Slug_4", "__GAME_METAL_SLUG_4__"),
     ("Metal Slug 5", "https://en.wikipedia.org/wiki/Metal_Slug_5", "__GAME_METAL_SLUG_5__"),
+    ("Crash CTR", "https://es.wikipedia.org/wiki/Crash_Team_Racing", "__GAME_CRASH_CTR__"),
+    ("Crash Bandicoot", "https://es.wikipedia.org/wiki/Crash_Bandicoot_(videojuego)", "__GAME_CRASH_BANDICOOT__"),
+    ("Crash Bandicoot 2", "https://es.wikipedia.org/wiki/Crash_Bandicoot_2:_Cortex_Strikes_Back", "__GAME_CRASH_BANDICOOT_2__"),
+    ("Crash Bandicoot 3", "https://es.wikipedia.org/wiki/Crash_Bandicoot_3:_Warped", "__GAME_CRASH_BANDICOOT_3__"),
+    ("Crash Bash", "https://es.wikipedia.org/wiki/Crash_Bash", "__GAME_CRASH_BASH__"),
 ]
 
 ANIMES = [
