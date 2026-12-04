@@ -17,7 +17,7 @@ def b64(path):
 # Todas las imágenes embebidas: marcador -> archivo.
 # Un solo diccionario y un solo bucle de sustitución en fill().
 IMAGE_FILES = {
-    "__HERO_PHOTO__": "assets/avatars/luffy.webp",
+    "__HERO_PHOTO__": "assets/avatars/mew.webp",
     "__PORTFOLIO_HERO__": "assets/portfolio-hero.png",
     "__AV_TINY__": "assets/avatars-256/tiny.webp",
     "__AV_TINY_TIGER__": "assets/avatars-256/tiny-tiger.webp",
@@ -130,7 +130,7 @@ def fill(template):
 AVATARS = [
     ("Monkey D Luffy", "__AV_LUFFY__",
      "El capitán de los sombreros de paja, en su quinta marcha, que es su fruta despertada; la fruta del DIOS del Sol, Nika. La cual le brinda una apariencia blanca, es elástico y puede transferir su elasticidad a otros objetos.",
-     True),
+     False),
     ("Tiny Tiger", "__AV_TINY_TIGER__",
      "El tigre de Crash, extremadamente musculoso, rudo, sin miedo, fuerte, siempre dispuesto a pelear si es necesario. Con su ropa única y su emblemática sonrisa. El mejor personaje de Crash.",
      False),
@@ -190,7 +190,7 @@ AVATARS = [
      False),
     ("Mew", "__AV_MEW__",
      "Mew, el Pokémon legendario de tipo psíquico, pequeño y rosado, con sus grandes ojos azules y su larga cola.",
-     False),
+     True),
 ]
 
 # (nombre, enlace, marcador de imagen)
@@ -329,8 +329,8 @@ index_html = """<!DOCTYPE html>
   </nav>
   <div class="hero-inner">
     <div class="profile-wrap">
-      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/luffy.mp4" autoplay loop muted playsinline preload="auto"></video>
-      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Monkey D Luffy, el capitán de los Piratas de Sombrero de Paja en su forma Gear 5" hidden>
+      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/mew.mp4" autoplay loop muted playsinline preload="auto"></video>
+      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Mew, el Pokémon legendario de tipo psíquico" hidden>
       <button class="profile-arrow" id="profile-arrow" type="button" aria-label="Cambiar foto de perfil" aria-expanded="false">▼</button>
       <div class="profile-menu" id="profile-menu" hidden>
         <button type="button" data-avatar="luffy">Monkey D Luffy</button>
