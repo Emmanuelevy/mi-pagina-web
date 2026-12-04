@@ -29,6 +29,7 @@ IMAGE_FILES = {
     "__AV_VELOCIRAPTOR__": "assets/avatars-256/velociraptor.webp",
     "__AV_TIRANOSAURIO__": "assets/avatars-256/tiranosaurio-rex.webp",
     "__AV_TIBURON__": "assets/avatars-256/tiburon.webp",
+    "__AV_ETERNATUS__": "assets/avatars-256/eternatus.webp",
     "__AV_PANDA__": "assets/avatars-256/panda.webp",
     "__AV_ITACHI__": "assets/avatars-256/itachi.webp",
     "__AV_GENGAR_BLANCO__": "assets/avatars-256/gengar-blanco.webp",
@@ -182,6 +183,9 @@ AVATARS = [
      False),
     ("Tiburón", "__AV_TIBURON__",
      "En la mitología hawaiana, los tiburones son &lsquo;aumākua: espíritus guardianes ancestrales que protegen a las familias, guían a los pescadores en el mar y castigan a quien rompe los kapu, los tabúes sagrados del océano. En muchas culturas del Pacífico el tiburón es un dios y mensajero del mar, símbolo de fuerza, respeto y protección: no se le teme solo como depredador, se le honra como guardián.",
+     False),
+    ("Eternatus", "__AV_ETERNATUS__",
+     "Eternatus, el Pokémon legendario de tipo veneno y dragón, con su cuerpo esquelético y su núcleo rojo brillante.",
      False),
 ]
 
@@ -344,6 +348,7 @@ index_html = """<!DOCTYPE html>
         <button type="button" data-avatar="velociraptor">Velociraptor</button>
         <button type="button" data-avatar="tiranosaurio">Tiranosaurio rex</button>
         <button type="button" data-avatar="tiburon">Tiburón</button>
+        <button type="button" data-avatar="eternatus">Eternatus</button>
       </div>
     </div>
     <h1>Emmanuel Salomón Santiago Bustamante</h1>
@@ -454,7 +459,8 @@ index_html = """<!DOCTYPE html>
     merlin: "__AV_MERLIN__",
     velociraptor: "__AV_VELOCIRAPTOR__",
     tiranosaurio: "__AV_TIRANOSAURIO__",
-    tiburon: "__AV_TIBURON__"
+    tiburon: "__AV_TIBURON__",
+    eternatus: "__AV_ETERNATUS__"
   };
   var AVATAR_VIDEOS = {
     luffy: "assets/videos/luffy.mp4",
@@ -475,7 +481,8 @@ index_html = """<!DOCTYPE html>
     merlin: "assets/videos/merlin.mp4",
     velociraptor: "assets/videos/velociraptor.mp4",
     tiranosaurio: "assets/videos/tiranosaurio.mp4",
-    tiburon: "assets/videos/tiburon.mp4"
+    tiburon: "assets/videos/tiburon.mp4",
+    eternatus: "assets/videos/eternatus.mp4"
   };
   (function () {
     document.querySelectorAll('.nav a[href^="#"]').forEach(function (a) {
