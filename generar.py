@@ -17,7 +17,7 @@ def b64(path):
 # Todas las imágenes embebidas: marcador -> archivo.
 # Un solo diccionario y un solo bucle de sustitución en fill().
 IMAGE_FILES = {
-    "__HERO_PHOTO__": "assets/avatars/mew.webp",
+    "__HERO_PHOTO__": "assets/avatars/santa-claus.webp",
     "__PORTFOLIO_HERO__": "assets/portfolio-hero.png",
     "__AV_TINY__": "assets/avatars-256/tiny.webp",
     "__AV_TINY_TIGER__": "assets/avatars-256/tiny-tiger.webp",
@@ -31,6 +31,7 @@ IMAGE_FILES = {
     "__AV_TIBURON__": "assets/avatars-256/tiburon.webp",
     "__AV_ETERNATUS__": "assets/avatars-256/eternatus.webp",
     "__AV_MEW__": "assets/avatars-256/mew.webp",
+    "__AV_SANTA_CLAUS__": "assets/avatars-256/santa-claus.webp",
     "__AV_PANDA__": "assets/avatars-256/panda.webp",
     "__AV_ITACHI__": "assets/avatars-256/itachi.webp",
     "__AV_GENGAR_BLANCO__": "assets/avatars-256/gengar-blanco.webp",
@@ -190,6 +191,9 @@ AVATARS = [
      False),
     ("Mew", "__AV_MEW__",
      "Mew, el Pokémon legendario de tipo psíquico, pequeño y rosado, con sus grandes ojos azules y su larga cola.",
+     False),
+    ("Santa Claus", "__AV_SANTA_CLAUS__",
+     "Santa Claus, con su traje rojo, su barba blanca y sus pupilas azul claro, reparte regalos y alegría en Navidad.",
      True),
 ]
 
@@ -329,8 +333,8 @@ index_html = """<!DOCTYPE html>
   </nav>
   <div class="hero-inner">
     <div class="profile-wrap">
-      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/mew.mp4" autoplay loop muted playsinline preload="auto"></video>
-      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Mew, el Pokémon legendario de tipo psíquico" hidden>
+      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/santa-claus.mp4" autoplay loop muted playsinline preload="auto"></video>
+      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Santa Claus, con su traje rojo, su barba blanca y sus pupilas azul claro, reparte regalos y alegría en Navidad." hidden>
       <button class="profile-arrow" id="profile-arrow" type="button" aria-label="Cambiar foto de perfil" aria-expanded="false">▼</button>
       <div class="profile-menu" id="profile-menu" hidden>
         <button type="button" data-avatar="luffy">Monkey D Luffy</button>
@@ -354,6 +358,7 @@ index_html = """<!DOCTYPE html>
         <button type="button" data-avatar="tiburon">Tiburón</button>
         <button type="button" data-avatar="eternatus">Eternatus</button>
         <button type="button" data-avatar="mew">Mew</button>
+        <button type="button" data-avatar="santa-claus">Santa Claus</button>
       </div>
     </div>
     <h1>Emmanuel Salomón Santiago Bustamante</h1>
@@ -466,7 +471,8 @@ index_html = """<!DOCTYPE html>
     tiranosaurio: "__AV_TIRANOSAURIO__",
     tiburon: "__AV_TIBURON__",
     eternatus: "__AV_ETERNATUS__",
-    mew: "__AV_MEW__"
+    mew: "__AV_MEW__",
+    "santa-claus": "__AV_SANTA_CLAUS__"
   };
   var AVATAR_VIDEOS = {
     luffy: "assets/videos/luffy.mp4",
@@ -489,7 +495,8 @@ index_html = """<!DOCTYPE html>
     tiranosaurio: "assets/videos/tiranosaurio.mp4",
     tiburon: "assets/videos/tiburon.mp4",
     eternatus: "assets/videos/eternatus.mp4",
-    mew: "assets/videos/mew.mp4"
+    mew: "assets/videos/mew.mp4",
+    "santa-claus": "assets/videos/santa-claus.mp4"
   };
   (function () {
     document.querySelectorAll('.nav a[href^="#"]').forEach(function (a) {
