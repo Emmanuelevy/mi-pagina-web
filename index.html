@@ -237,12 +237,21 @@
     if (!video) return;
     video.muted = true;
     function intentar() {
-      var p = video.play();
-      if (p && p.catch) p.catch(function () {});
+      if (video.paused) {
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      }
     }
+    video.addEventListener('loadedmetadata', intentar);
     video.addEventListener('canplay', intentar);
+    video.addEventListener('canplaythrough', intentar);
     document.addEventListener('pointerdown', intentar, { once: true });
     intentar();
+    var reintentos = setInterval(function () {
+      if (!video.paused) { clearInterval(reintentos); return; }
+      intentar();
+    }, 500);
+    setTimeout(function () { clearInterval(reintentos); }, 10000);
   })();
   (function () {
     var btn = document.getElementById('back-to-top');
