@@ -213,6 +213,7 @@
         video.hidden = false;
         photo.hidden = true;
         video.muted = true;
+        video.defaultMuted = true;
         var p = video.play();
         if (p && p.catch) p.catch(function () {});
       } else {
@@ -235,9 +236,18 @@
   (function () {
     var video = document.getElementById('hero-video');
     if (!video) return;
+    // Safari/iOS no siempre aplica el atributo muted del HTML a la
+    // propiedad del video; hay que fijarla por código, junto con
+    // defaultMuted, para que permita reproducir solo y sin sonido.
     video.muted = true;
+    video.defaultMuted = true;
+    video.setAttribute('muted', '');
+    video.setAttribute('playsinline', '');
+    video.playsInline = true;
     function intentar() {
+      if (video.hidden || document.hidden) return;
       if (video.paused) {
+        video.muted = true;
         var p = video.play();
         if (p && p.catch) p.catch(function () {});
       }
@@ -246,12 +256,37 @@
     video.addEventListener('canplay', intentar);
     video.addEventListener('canplaythrough', intentar);
     document.addEventListener('pointerdown', intentar, { once: true });
+    // Si la página cargó en segundo plano (como pasa dentro de la
+    // app) y el navegador pausó el video, se reanuda en cuanto la
+    // página vuelve a verse, sin esperar un clic.
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) intentar();
+    });
+    window.addEventListener('pageshow', intentar);
+    window.addEventListener('focus', intentar);
+    // El espacio que muestra esta página en vivo avisa cuando vuelve
+    // a primer plano; al recibir el aviso se reanuda el video.
+    window.addEventListener('message', function (e) {
+      if (e.data === 'resume-profile-video') intentar();
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) intentar();
+      }).observe(video);
+    }
+    // Si el navegador lo pausa ya visible, se vuelve a intentar.
+    video.addEventListener('pause', function () {
+      if (!video.hidden && !document.hidden) setTimeout(intentar, 300);
+    });
     intentar();
+    // Reintentos mientras siga pausado, sin corte a los 10 segundos:
+    // dentro de la app la página puede tardar más en quedar visible.
+    // Se detienen en cuanto el video ya se está reproduciendo.
     var reintentos = setInterval(function () {
       if (!video.paused) { clearInterval(reintentos); return; }
       intentar();
     }, 500);
-    setTimeout(function () { clearInterval(reintentos); }, 10000);
+    video.addEventListener('playing', function () { clearInterval(reintentos); });
   })();
   (function () {
     var btn = document.getElementById('back-to-top');
