@@ -17,8 +17,9 @@ def b64(path):
 # Todas las imágenes embebidas: marcador -> archivo.
 # Un solo diccionario y un solo bucle de sustitución en fill().
 IMAGE_FILES = {
-    "__HERO_PHOTO__": "assets/avatars/santa-claus.webp",
+    "__HERO_PHOTO__": "assets/avatars/goku.webp",
     "__PORTFOLIO_HERO__": "assets/portfolio-hero.png",
+    "__AV_GOKU__": "assets/avatars-256/goku.webp",
     "__AV_TINY__": "assets/avatars-256/tiny.webp",
     "__AV_TINY_TIGER__": "assets/avatars-256/tiny-tiger.webp",
     "__AV_LUFFY__": "assets/avatars-256/luffy.webp",
@@ -32,6 +33,7 @@ IMAGE_FILES = {
     "__AV_ETERNATUS__": "assets/avatars-256/eternatus.webp",
     "__AV_MEW__": "assets/avatars-256/mew.webp",
     "__AV_SANTA_CLAUS__": "assets/avatars-256/santa-claus.webp",
+    "__AV_HAUNTER__": "assets/avatars-256/haunter.webp",
     "__AV_PANDA__": "assets/avatars-256/panda.webp",
     "__AV_ITACHI__": "assets/avatars-256/itachi.webp",
     "__AV_GENGAR_BLANCO__": "assets/avatars-256/gengar-blanco.webp",
@@ -129,6 +131,21 @@ def fill(template):
 
 # (nombre, marcador de imagen, descripción, es el avatar puesto)
 AVATARS = [
+    ("Goku", "__AV_GOKU__",
+     "Goku, el saiyajin de Dragon Ball, con su pelo negro en picos, su camisa azul, su faja blanca y sus pantalones verdes, siempre listo para pelear y proteger a sus amigos con toda su fuerza.",
+     True),
+    ("Haunter", "__AV_HAUNTER__",
+     "Haunter, el Pokémon de tipo fantasma y veneno, con su cuerpo morado hecho de gas, sus dos ojos enormes, su gran boca con dientes morados y su lengua roja que ocupa toda la boca. Sus manos flotan cerca de él sin estar unidas a su cuerpo, y le encanta divertirse en la oscuridad.",
+     False),
+    ("Santa Claus", "__AV_SANTA_CLAUS__",
+     "Santa Claus, con su traje rojo, su barba blanca y sus pupilas azul claro, reparte regalos y alegría en Navidad.",
+     False),
+    ("Mew", "__AV_MEW__",
+     "Mew, el Pokémon legendario de tipo psíquico, pequeño y rosado, con sus grandes ojos azules y su larga cola.",
+     False),
+    ("Eternatus", "__AV_ETERNATUS__",
+     "Eternatus, el Pokémon legendario de tipo veneno y dragón, con su cuerpo esquelético y su núcleo rojo brillante.",
+     False),
     ("Monkey D Luffy", "__AV_LUFFY__",
      "El capitán de los sombreros de paja, en su quinta marcha, que es su fruta despertada; la fruta del DIOS del Sol, Nika. La cual le brinda una apariencia blanca, es elástico y puede transferir su elasticidad a otros objetos.",
      False),
@@ -186,15 +203,6 @@ AVATARS = [
     ("Tiburón", "__AV_TIBURON__",
      "En la mitología hawaiana, los tiburones son &lsquo;aumākua: espíritus guardianes ancestrales que protegen a las familias, guían a los pescadores en el mar y castigan a quien rompe los kapu, los tabúes sagrados del océano. En muchas culturas del Pacífico el tiburón es un dios y mensajero del mar, símbolo de fuerza, respeto y protección: no se le teme solo como depredador, se le honra como guardián.",
      False),
-    ("Eternatus", "__AV_ETERNATUS__",
-     "Eternatus, el Pokémon legendario de tipo veneno y dragón, con su cuerpo esquelético y su núcleo rojo brillante.",
-     False),
-    ("Mew", "__AV_MEW__",
-     "Mew, el Pokémon legendario de tipo psíquico, pequeño y rosado, con sus grandes ojos azules y su larga cola.",
-     False),
-    ("Santa Claus", "__AV_SANTA_CLAUS__",
-     "Santa Claus, con su traje rojo, su barba blanca y sus pupilas azul claro, reparte regalos y alegría en Navidad.",
-     True),
 ]
 
 # (nombre, enlace, marcador de imagen)
@@ -333,10 +341,15 @@ index_html = """<!DOCTYPE html>
   </nav>
   <div class="hero-inner">
     <div class="profile-wrap">
-      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/santa-claus.mp4" autoplay loop muted playsinline preload="auto"></video>
-      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Santa Claus, con su traje rojo, su barba blanca y sus pupilas azul claro, reparte regalos y alegría en Navidad." hidden>
+      <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/goku.mp4" autoplay loop muted playsinline preload="auto"></video>
+      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Goku, el saiyajin de Dragon Ball, con su pelo negro en picos, su camisa azul, su faja blanca y sus pantalones verdes, siempre listo para pelear y proteger a sus amigos con toda su fuerza." hidden>
       <button class="profile-arrow" id="profile-arrow" type="button" aria-label="Cambiar foto de perfil" aria-expanded="false">▼</button>
       <div class="profile-menu" id="profile-menu" hidden>
+        <button type="button" data-avatar="goku">Goku</button>
+        <button type="button" data-avatar="haunter">Haunter</button>
+        <button type="button" data-avatar="santa-claus">Santa Claus</button>
+        <button type="button" data-avatar="mew">Mew</button>
+        <button type="button" data-avatar="eternatus">Eternatus</button>
         <button type="button" data-avatar="luffy">Monkey D Luffy</button>
         <button type="button" data-avatar="tiny_tiger">Tiny Tiger</button>
         <button type="button" data-avatar="numero_1">Número 1</button>
@@ -356,9 +369,6 @@ index_html = """<!DOCTYPE html>
         <button type="button" data-avatar="velociraptor">Velociraptor</button>
         <button type="button" data-avatar="tiranosaurio">Tiranosaurio rex</button>
         <button type="button" data-avatar="tiburon">Tiburón</button>
-        <button type="button" data-avatar="eternatus">Eternatus</button>
-        <button type="button" data-avatar="mew">Mew</button>
-        <button type="button" data-avatar="santa-claus">Santa Claus</button>
       </div>
     </div>
     <h1>Emmanuel Salomón Santiago Bustamante</h1>
@@ -451,6 +461,7 @@ index_html = """<!DOCTYPE html>
     document.body.classList.add('embedded');
   }
   var AVATARS = {
+    goku: "__AV_GOKU__",
     luffy: "__AV_LUFFY__",
     tiny_tiger: "__AV_TINY_TIGER__",
     numero_1: "__AV_NUMERO_1__",
@@ -472,9 +483,11 @@ index_html = """<!DOCTYPE html>
     tiburon: "__AV_TIBURON__",
     eternatus: "__AV_ETERNATUS__",
     mew: "__AV_MEW__",
-    "santa-claus": "__AV_SANTA_CLAUS__"
+    "santa-claus": "__AV_SANTA_CLAUS__",
+    haunter: "__AV_HAUNTER__"
   };
   var AVATAR_VIDEOS = {
+    goku: "assets/videos/goku.mp4",
     luffy: "assets/videos/luffy.mp4",
     tiny_tiger: "assets/videos/tiny-tiger.mp4",
     numero_1: "assets/videos/numero-1.mp4",
@@ -496,7 +509,8 @@ index_html = """<!DOCTYPE html>
     tiburon: "assets/videos/tiburon.mp4",
     eternatus: "assets/videos/eternatus.mp4",
     mew: "assets/videos/mew.mp4",
-    "santa-claus": "assets/videos/santa-claus.mp4"
+    "santa-claus": "assets/videos/santa-claus.mp4",
+    haunter: "assets/videos/haunter.mp4"
   };
   (function () {
     document.querySelectorAll('.nav a[href^="#"]').forEach(function (a) {
