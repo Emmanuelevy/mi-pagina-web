@@ -141,7 +141,7 @@ AVATARS = [
      "Santa Claus, con su traje rojo, su barba blanca y sus pupilas azul claro, reparte regalos y alegría en Navidad.",
      False),
     ("Mew", "__AV_MEW__",
-     "Mew, el Pokémon legendario de tipo psíquico, pequeño y rosado, con sus grandes ojos azules y su larga cola.",
+     "Pokemon de tipo Psíquico, sin mencionar al creador de los Pokemon; Arceus, es el primer Pokemon en la existencia, tiene ADN de todos los demás Pokemon, es el más poderoso sin contar a Arceus y pocos seres se encuentran con el, es un momento maravilloso.",
      False),
     ("Eternatus", "__AV_ETERNATUS__",
      "Fue hallado en el interior de un meteorito caído hace 20,000 años. Por lo visto, está relacionado con el misterio que rodea al fenómeno Dinamax. Se alimenta de la energía que brota de la tierra de Galar absorbiéndola por el núcleo del pecho.",
