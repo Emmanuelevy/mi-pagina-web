@@ -192,7 +192,7 @@ AVATARS = [
      "El fantasma negro es una bola flotante oscura rodeada de un aura de fuego morado, intimidante y misterioso, que parece correr dejando una estela de llamas detrás. Ahora con dos colmillos y la boca roja.",
      False),
     ("Merlin", "__AV_MERLIN__",
-     "Merlin es el mago más famoso de la leyenda artúrica, consejero del rey Arturo y maestro de la magia. Con su larga barba blanca, su sombrero puntiagudo y su báculo, es símbolo de sabiduría, poder y misterio.",
+     "Mago y sabio, siendo uno de los magos más poderosos de toda la historia del mundo de la magia, estudió en Hogwarts, perteneciente a la casa de Slytherin.",
      False),
     ("Velociraptor", "__AV_VELOCIRAPTOR__",
      "El velociraptor fue un dinosaurio pequeño pero muy inteligente y rápido, famoso por cazar en manada y por su garra en forma de hoz en cada pie. En la cultura popular es símbolo de astucia, velocidad y trabajo en equipo.",
