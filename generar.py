@@ -132,7 +132,7 @@ def fill(template):
 # (nombre, marcador de imagen, descripción, es el avatar puesto)
 AVATARS = [
     ("Goku", "__AV_GOKU__",
-     "Goku, el saiyajin de Dragon Ball, con su pelo negro en picos, su camisa azul, su faja blanca y sus pantalones verdes, siempre listo para pelear y proteger a sus amigos con toda su fuerza.",
+     "El guerrero Saiyajin con un corazón puro, de sangre pura y al que le gusta pelear, siempre se esfuerza al máximo, lo que hace que siempre supere sus propios límites, además es siempre tranquilo y divertido.",
      True),
     ("Haunter", "__AV_HAUNTER__",
      "Haunter, el Pokémon de tipo fantasma y veneno, con su cuerpo morado hecho de gas, sus dos ojos enormes, su gran boca con dientes morados y su lengua roja que ocupa toda la boca. Sus manos flotan cerca de él sin estar unidas a su cuerpo, y le encanta divertirse en la oscuridad.",
@@ -342,7 +342,8 @@ index_html = """<!DOCTYPE html>
   <div class="hero-inner">
     <div class="profile-wrap">
       <video class="hero-avatar hero-video" id="hero-video" src="assets/videos/goku.mp4" autoplay loop muted playsinline preload="auto"></video>
-      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="Goku, el saiyajin de Dragon Ball, con su pelo negro en picos, su camisa azul, su faja blanca y sus pantalones verdes, siempre listo para pelear y proteger a sus amigos con toda su fuerza." hidden>
+      <img class="hero-avatar hero-photo" id="hero-photo" src="__HERO_PHOTO__" alt="El guerrero Saiyajin con un corazón puro, de sangre pura y al que le gusta pelear, siempre se esfuerza al máximo, lo que hace que siempre supere sus propios límites, además es siempre tranquilo y divertido." hidden>
+      <button class="hero-play" id="hero-play" type="button" aria-label="Reproducir video" hidden>▶</button>
       <button class="profile-arrow" id="profile-arrow" type="button" aria-label="Cambiar foto de perfil" aria-expanded="false">▼</button>
       <div class="profile-menu" id="profile-menu" hidden>
         <button type="button" data-avatar="goku">Goku</button>
@@ -607,6 +608,34 @@ index_html = """<!DOCTYPE html>
     video.addEventListener('pause', function () {
       if (!video.hidden && !document.hidden) setTimeout(intentar, 300);
     });
+    // Botón para arrancar el video con un toque cuando el navegador
+    // bloquea el arranque automático (como pasa en el teléfono).
+    var playBtn = document.getElementById('hero-play');
+    function mostrarBoton() {
+      if (playBtn && !video.hidden && video.paused) playBtn.hidden = false;
+    }
+    function ocultarBoton() {
+      if (playBtn) playBtn.hidden = true;
+    }
+    video.addEventListener('play', ocultarBoton);
+    video.addEventListener('pause', mostrarBoton);
+    if (playBtn) {
+      playBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        video.muted = true;
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+    }
+    video.addEventListener('click', function () {
+      if (video.paused) {
+        video.muted = true;
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+    });
+    // Si el arranque automático fue bloqueado, mostrar el botón.
+    setTimeout(mostrarBoton, 1200);
     intentar();
     // Reintentos mientras siga pausado, sin corte a los 10 segundos:
     // dentro de la app la página puede tardar más en quedar visible.
