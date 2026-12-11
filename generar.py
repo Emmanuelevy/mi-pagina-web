@@ -159,7 +159,7 @@ AVATARS = [
      "Con un diseño completamente nuevo y la potencia del chip A19 Pro, ofrece un rendimiento, sistema de cámaras y duración de la batería sin precedentes en un iPhone.",
      False),
     ("Mushu", "__AV_MUSHU__",
-     "El dragon rojo, guardián de Fa Mulán. Aparentemente un ShengLong; puede lanzar fuego y siempre se encuentra listo para ayudar y ganar con su fuerza, ingenio, valentía y su gran corazón.",
+     "El dragón guardián, aparentemente es de la especie de ShengLong es escandalosamente divertido, curioso, escupe fuego y siempre está al pendiente de su ser querido.",
      False),
     ("Basilisco", "__AV_BASILISCO__",
      "Es el basilisco macho de Herpo el Loco, el primer basilisco del que hay constancia en los libros de Harry Potter. Nace de un huevo de gallina incubado por un sapo, y el macho luce una pluma escarlata sobre la cabeza. Su mirada mata a quien la ve directo a sus ojos amarillos.",
