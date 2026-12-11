@@ -168,7 +168,7 @@ AVATARS = [
      "Es de tipo fantasma y veneno. Shiny. Al gigamaxizarse, gran parte de su cuerpo queda sumergido en otra dimensión a través de una enorme boca abierta en el suelo, esperando atrapar a quien se acerque.",
      False),
     ("Gengar", "__AV_GENGAR__",
-     "Es de tipo fantasma y veneno. Siempre lleva una sonrisa ya que nunca se rinde, es muy alegre, su lealtad y su vínculo son inquebrantables, además es muy afectuoso.",
+     "Pokemon de tipo fantasma y veneno. El Pokemon sombra, es la evolución de Haunter y la última, aunque puede mega evolucionar pero esa mega es momentánea, volviendo a su estado original, Gengar. Su ataque más famoso es bola sombra. Es un Pokemon fiel.",
      False),
     ("Mega Gengar", "__AV_GENGAR_BLANCO__",
      "Es de tipo fantasma y veneno, es shiny, tiene un tercer ojo que jamás parpadea y le permite checar otras dimensiones.",
