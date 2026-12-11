@@ -162,7 +162,7 @@ AVATARS = [
      "El dragón guardián, aparentemente es de la especie de ShengLong es escandalosamente divertido, curioso, escupe fuego y siempre está al pendiente de su ser querido.",
      False),
     ("Basilisco", "__AV_BASILISCO__",
-     "Es el basilisco macho de Herpo el Loco, el primer basilisco del que hay constancia en los libros de Harry Potter. Nace de un huevo de gallina incubado por un sapo, y el macho luce una pluma escarlata sobre la cabeza. Su mirada mata a quien la ve directo a sus ojos amarillos.",
+     "Conocido también como el rey de las serpientes, es una criatura gigante la cual tenía la capacidad de matarte con una sola mirada. Curiosamente, para que nazca uno, el huevo de una gallina tenía que ser incubado bajo un sapo. El macho tiene una pluma en la cabeza mientras que la hembra no.",
      False),
     ("Gengar Gigamax", "__AV_GENGAR_GIGAMAX__",
      "Es de tipo fantasma y veneno. Shiny. Al gigamaxizarse, gran parte de su cuerpo queda sumergido en otra dimensión a través de una enorme boca abierta en el suelo, esperando atrapar a quien se acerque.",
