@@ -156,7 +156,7 @@ AVATARS = [
      "Miguel, el líder de los Chicos del Barrio, con su porte y liderazgo nato siempre al frente listo para combatir la tiranía de los adultos. Viste lentes negros, su playera roja y sus botas con propulsores siempre acompañándolo en todas las misiones. Es genial.",
      False),
     ("iPhone", "__AV_IPHONE__",
-     "Este iPhone rojo con su sofisticada tecnología, limpia, fluida, con sus piecitos, manitas y su carita bonita, siempre está listo para ayudarte con mucho amor.",
+     "Con un diseño completamente nuevo y la potencia del chip A19 Pro, ofrece un rendimiento, sistema de cámaras y duración de la batería sin precedentes en un iPhone.",
      False),
     ("Mushu", "__AV_MUSHU__",
      "El dragon rojo, guardián de Fa Mulán. Aparentemente un ShengLong; puede lanzar fuego y siempre se encuentra listo para ayudar y ganar con su fuerza, ingenio, valentía y su gran corazón.",
