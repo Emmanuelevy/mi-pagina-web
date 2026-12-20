@@ -460,6 +460,16 @@ index_html = """<!DOCTYPE html>
 <script>
   if (window.self !== window.top) {
     document.body.classList.add('embedded');
+    // Aviso al espacio que muestra esta página en vivo: solo al
+    // recibirlo destapa el iframe; si el contenido no se pintó, el
+    // aviso no llega y queda visible la portada del espacio.
+    var avisarLista = function () {
+      try { window.parent.postMessage('mi-pagina-lista', '*'); } catch (e) {}
+    };
+    avisarLista();
+    document.addEventListener('DOMContentLoaded', avisarLista);
+    window.addEventListener('load', avisarLista);
+    window.addEventListener('pageshow', avisarLista);
   }
   var AVATARS = {
     goku: "__AV_GOKU__",
@@ -696,6 +706,13 @@ __CARDS__
 <script>
   if (window.self !== window.top) {
     document.body.classList.add('embedded');
+    var avisarLista = function () {
+      try { window.parent.postMessage('mi-pagina-lista', '*'); } catch (e) {}
+    };
+    avisarLista();
+    document.addEventListener('DOMContentLoaded', avisarLista);
+    window.addEventListener('load', avisarLista);
+    window.addEventListener('pageshow', avisarLista);
   }
 </script>
 </body>
